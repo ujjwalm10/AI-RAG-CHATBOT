@@ -5,7 +5,7 @@
 The **RAG AI Chatbot** is an AI-powered application that allows users to upload PDF documents and ask questions about their contents. It uses Retrieval-Augmented Generation (RAG) to extract information from documents, retrieve relevant text, and generate contextual answers.
 
 Instead of relying solely on the AI's pre-trained knowledge, the chatbot searches the uploaded document to provide answers based on the information available in it.
-
+github repository link - https://github.com/ujjwalm10/AI-RAG-CHATBOT.git
 ---
 
 ## 🎯 Features
